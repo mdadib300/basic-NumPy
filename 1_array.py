@@ -1,4 +1,4 @@
-# import numpy and give it a nickname (Has to import in every NumPy file)
+# import numpy and give it a nickname (Must be imported in every NumPy file)
 import numpy as np
 # Just checking the version
 print(np.__version__)
